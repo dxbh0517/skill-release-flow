@@ -1,0 +1,32 @@
+{
+  "name": "release-flow",
+  "title": "Release Flow",
+  "tagline": "Gated promotion, staging, gradual rollout, rollback, expand/contract migrations, rehearsed drills.",
+  "category": "ops",
+  "version": "1.0.0",
+  "harnesses": [
+    "claude-code",
+    "codex",
+    "cursor",
+    "t3-code"
+  ],
+  "requires": [
+    "git",
+    "sh",
+    "node (for the migrate template)"
+  ],
+  "works_with": [
+    "ship",
+    "quality-gates",
+    "environment-model",
+    "secrets-hygiene"
+  ],
+  "triggers": [
+    "migrations on deploy",
+    "set up staging",
+    "safe rollback",
+    "expand and contract",
+    "rollback drill",
+    "we're moving hosts"
+  ]
+}

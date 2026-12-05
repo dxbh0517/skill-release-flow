@@ -1,0 +1,23 @@
+{
+  "should_trigger": [
+    "how should migrations run on deploy so instant rollback stays safe?",
+    "set up a staging environment and promote to production only after it's verified",
+    "our build runs prisma migrate deploy on every build including previews, is that a problem?",
+    "plan a zero-downtime migration to rename a column using expand and contract",
+    "we deleted the nightly db backup job and rely on neon point-in-time restore. is that enough?",
+    "write a rollback and restore drill for this app and when to run it",
+    "move this NestJS API from railway to vercel, what breaks?",
+    "add canary / rolling releases to production on fly",
+    "the app crashed after deploy because an env var was missing, how do we stop that in the release process"
+  ],
+  "should_not_trigger": [
+    "ship it",
+    "merge this PR and redeploy",
+    "add a pre-push hook that runs typecheck",
+    "give each preview its own neon branch",
+    "what's deployed where across all my accounts",
+    "roll back this git commit locally",
+    "set up mise tasks for setup and dev",
+    "rotate the database password"
+  ]
+}
