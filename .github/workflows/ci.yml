@@ -14,5 +14,6 @@ jobs:
       - uses: actions/setup-node@v6
         with:
           node-version: "22"
+          package-manager-cache: false
       - run: python3 tools/check_skill.py
       - run: bash tests/run.sh
